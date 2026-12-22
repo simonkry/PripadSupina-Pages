@@ -5,7 +5,7 @@
       ${H("vana","Prázdná vana, na dně červená papírová loďka")}
       <b>24. prosince • 16.08</b>
       <p>Kapr Karel zmizel. Na dně loďky je vzkaz psaný mokrou ploutví.</p>
-      <blockquote>„Slyšel jsem, že budu u večeře. Pak jsem zjistil, v jaké roli.“</blockquote>
+      <blockquote>„Slyšel jsem, že budu u večeře. Pak jsem zjistil, v jakém stavu.“</blockquote>
       <p>Každý otevřete svůj spis na vlastním telefonu. Co zjistíte, řekněte ostatním.</p>${I("Otevřít můj spis",1)}`)}function _(){z(`<h1>Nájemník bez bot</h1>${H("klic","Klíč na červené šňůrce a zlatá šupina")}
       <p>Zájemce se ptal jen na vanu. Klíč patří k jednomu z bytů 1 až 4. <b>Přesně jeden z těchto čtyř výroků je nepravdivý.</b></p>
       <div class="note vyroky">${v.vyroky.map(([e,t],a)=>`<fieldset><legend><b>${e}</b> „${t}“</legend><div class="volby">${["pravda","lež","nevím"].map(i=>`<label><input type="radio" name="v${a}" value="${i}"${p.pozn[a]===i?" checked":""}><span>${i}</span></label>`).join("")}</div></fieldset>`).join("")}</div>
